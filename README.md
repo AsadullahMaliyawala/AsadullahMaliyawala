@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v4.svg">
-  <img alt="Asadullah Maliyawala, Data & AI Engineer and language-model researcher" src="assets/banner-light-v4.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v5.svg">
+  <img alt="Asadullah Maliyawala, Data & AI Engineer and language-model researcher" src="assets/banner-light-v5.svg" width="100%">
 </picture>
 
 <p align="center">
