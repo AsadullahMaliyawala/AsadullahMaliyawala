@@ -32,7 +32,7 @@ I work as a **Data & AI Engineer** at The Media Gale, shipping LLM pipelines, ag
   </tr>
 </table>
 
-Also: a Python **trading engine** that combines LLM sentiment (Anthropic API) with technical signals. It only places orders above a 70% confidence threshold, with hard stop-loss and daily loss limits.
+**Now building: Canopy**, an AI operating system. A Secretary agent takes requests in plain language, plans the work and spawns specialist agents. Each agent has its own identity, tasks, isolated computer, tools, permissions, memory and audit trail. Security is enforced outside the model: sensitive tool calls go through a permission engine and a token-bound approval center, credentials are stored only as references, and workspaces never share data. Phase 1 (control plane and live command center) is built with FastAPI, Next.js, PostgreSQL, Redis and server-sent events; Docker sandboxes and Playwright browsers come next.
 
 ## 📄 Research
 
