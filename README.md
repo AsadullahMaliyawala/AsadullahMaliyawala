@@ -3,11 +3,15 @@
   <img alt="Asadullah Maliyawala, Data & AI Engineer and language-model researcher" src="assets/banner-light.svg" width="100%">
 </picture>
 
+<br>
+
 <p align="center">
-  <a href="https://arxiv.org/abs/2611.31790"><img src="https://img.shields.io/badge/arXiv-2611.31790-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv paper"></a>
-  <a href="https://huggingface.co/Asadullah1569"><img src="https://img.shields.io/badge/Hugging%20Face-Asadullah1569-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+  <a href="https://arxiv.org/abs/2611.31790"><img src="https://img.shields.io/badge/arXiv-2611.31790-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv paper"></a>&nbsp;
+  <a href="https://huggingface.co/Asadullah1569"><img src="https://img.shields.io/badge/Hugging%20Face-Asadullah1569-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>&nbsp;
   <a href="https://www.linkedin.com/in/asadullah-maliyawala/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjQuNSIgeT0iOS41IiB3aWR0aD0iMyIgaGVpZ2h0PSIxMCIgZmlsbD0iIzBhNjZjMiIvPjxjaXJjbGUgY3g9IjYiIGN5PSI2LjIiIHI9IjEuOCIgZmlsbD0iIzBhNjZjMiIvPjxwYXRoIGQ9Ik0xMCA5LjVoMi45djEuNGMuNS0uOSAxLjYtMS43IDMuMi0xLjcgMyAwIDMuNSAyIDMuNSA0LjV2NS44aC0zdi01LjFjMC0xLjIgMC0yLjctMS43LTIuN3MtMS45IDEuMy0xLjkgMi42djUuMkgxMHoiIGZpbGw9IiMwYTY2YzIiLz48L3N2Zz4=" alt="LinkedIn"></a>
 </p>
+
+<br>
 
 I build AI systems that run in production, and I study how language models work underneath.
 
