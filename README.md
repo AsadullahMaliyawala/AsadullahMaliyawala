@@ -60,9 +60,11 @@ Merged fixes in the Python AI and data ecosystem, each with tests.
   <tr>
     <td align="center" width="96"><a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/lancedb.png?size=80" width="48" alt="LanceDB"><br><sub><b>LanceDB</b></sub></a><br><sub>✅ 4 merged</sub></td>
     <td align="center" width="96"><a href="https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/qdrant.png?size=80" width="48" alt="Qdrant"><br><sub><b>Qdrant</b></sub></a><br><sub>✅ 1 merged</sub></td>
+    <td align="center" width="96"><a href="https://github.com/pydata/xarray/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/pydata.png?size=80" width="48" alt="xarray"><br><sub><b>xarray</b></sub></a><br><sub>✅ 1 merged</sub></td>
   </tr>
 </table>
 
+- **xarray** · [Treat masked values as missing in in-place operations like `+=`, instead of silently using the data under the mask](https://github.com/pydata/xarray/pull/11955)
 - **LanceDB** · [Support pydantic's `PastDate`, `FutureDate`, `PastDatetime` and `FutureDatetime` in table schemas](https://github.com/lancedb/lancedb/pull/5424)
 - **LanceDB** · [Skip rows with no text when reranking with the AnswerDotAI and ColBERT rerankers, instead of failing the whole call](https://github.com/lancedb/lancedb/pull/5414)
 - **LanceDB** · [Write `pandas.NA` as `NULL` in `table.update` instead of raising](https://github.com/lancedb/lancedb/pull/5408)
