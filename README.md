@@ -4,9 +4,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2611.31790"><img src="https://img.shields.io/badge/arXiv-2611.31790-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv paper"></a>&nbsp;
-  <a href="https://huggingface.co/Asadullah1569"><img src="https://img.shields.io/badge/Hugging%20Face-Asadullah1569-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/asadullah-maliyawala/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHg9IjQuNSIgeT0iOS41IiB3aWR0aD0iMyIgaGVpZ2h0PSIxMCIgZmlsbD0iIzBhNjZjMiIvPjxjaXJjbGUgY3g9IjYiIGN5PSI2LjIiIHI9IjEuOCIgZmlsbD0iIzBhNjZjMiIvPjxwYXRoIGQ9Ik0xMCA5LjVoMi45djEuNGMuNS0uOSAxLjYtMS43IDMuMi0xLjcgMyAwIDMuNSAyIDMuNSA0LjV2NS44aC0zdi01LjFjMC0xLjIgMC0yLjctMS43LTIuN3MtMS45IDEuMy0xLjkgMi42djUuMkgxMHoiIGZpbGw9IiMwYTY2YzIiLz48L3N2Zz4=" alt="LinkedIn"></a>
+  <a href="https://arxiv.org/abs/2611.31790"><img src="assets/badges/arxiv-paper-hero.svg" alt="arXiv paper"></a>&nbsp;
+  <a href="https://huggingface.co/Asadullah1569"><img src="assets/badges/hugging-face-hero.svg" alt="Hugging Face"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/asadullah-maliyawala/"><img src="assets/badges/linkedin-hero.svg" alt="LinkedIn"></a>
 </p>
 
 <br>
@@ -36,9 +36,9 @@ I work as a **Data & AI Engineer** at The Media Gale, shipping LLM pipelines, ag
 
 ## 📄 Research
 
-<a href="https://arxiv.org/abs/2611.31790"><img src="https://img.shields.io/badge/arXiv-cs.LG-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
-<a href="https://huggingface.co/Asadullah1569/bytelm-local64-350m"><img src="https://img.shields.io/badge/weights-bytelm--local64--350m-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="weights"></a>
-<a href="https://github.com/AsadullahMaliyawala/bytelm-local64"><img src="https://img.shields.io/badge/code-bytelm--local64-24292f?style=flat-square&logo=github" alt="code"></a>
+<a href="https://arxiv.org/abs/2611.31790"><img src="assets/badges/arxiv-flat.svg" alt="arXiv"></a>
+<a href="https://huggingface.co/Asadullah1569/bytelm-local64-350m"><img src="assets/badges/weights-flat.svg" alt="weights"></a>
+<a href="https://github.com/AsadullahMaliyawala/bytelm-local64"><img src="assets/badges/code-flat.svg" alt="code"></a>
 
 **Byte Patches versus BPE at Matched Data: A Matched-Twin Comparison at 350M Parameters** (2026)<br>
 A. Maliyawala, A. Lisal · [arXiv:2611.31790](https://arxiv.org/abs/2611.31790)
@@ -75,55 +75,55 @@ Merged fixes in the Python AI and data ecosystem, each with tests.
 
 **AI & ML**<br>
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/static/v1?label=&message=scikit-learn&color=F7931E&style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="assets/badges/python-flat.svg" alt="Python">
+  <img src="assets/badges/pytorch-flat.svg" alt="PyTorch">
+  <img src="assets/badges/tensorflow-flat.svg" alt="TensorFlow">
+  <img src="assets/badges/scikit-learn-flat.svg" alt="scikit-learn">
+  <img src="assets/badges/transformers-flat.svg" alt="Transformers">
+  <img src="assets/badges/opencv-flat.svg" alt="OpenCV">
+  <img src="assets/badges/pandas-flat.svg" alt="pandas">
+  <img src="assets/badges/numpy-flat.svg" alt="NumPy">
 </p>
 
 **AI tools & agents**<br>
 <p>
-  <img src="https://img.shields.io/badge/Microsoft%20Copilot-1F1F1F?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEwLjUiIGhlaWdodD0iMTAuNSIgZmlsbD0iI0YyNTAyMiIvPjxyZWN0IHg9IjEyLjUiIHk9IjEiIHdpZHRoPSIxMC41IiBoZWlnaHQ9IjEwLjUiIGZpbGw9IiM3RkJBMDAiLz48cmVjdCB4PSIxIiB5PSIxMi41IiB3aWR0aD0iMTAuNSIgaGVpZ2h0PSIxMC41IiBmaWxsPSIjMDBBNEVGIi8+PHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjEwLjUiIGhlaWdodD0iMTAuNSIgZmlsbD0iI0ZGQjkwMCIvPjwvc3ZnPg==" alt="Microsoft Copilot">
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude">
-  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor">
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+  <img src="assets/badges/microsoft-copilot-flat.svg" alt="Microsoft Copilot">
+  <img src="assets/badges/github-copilot-flat.svg" alt="GitHub Copilot">
+  <img src="assets/badges/claude-flat.svg" alt="Claude">
+  <img src="assets/badges/cursor-flat.svg" alt="Cursor">
+  <img src="assets/badges/ollama-flat.svg" alt="Ollama">
+  <img src="assets/badges/n8n-flat.svg" alt="n8n">
 </p>
 
 **Cloud & DevOps**<br>
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTIuNSAxNC41YzUuNSA0IDEzLjUgNCAxOSAwIiBmaWxsPSJub25lIiBzdHJva2U9IiNGRjk5MDAiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTguMiAxMi42bDMuNiAxLjYtMS4zIDMuNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkY5OTAwIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMTIiIHk9IjEwLjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjkiIGZpbGw9IiNmZmYiPmF3czwvdGV4dD48L3N2Zz4=" alt="AWS">
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjEwLjUiIGhlaWdodD0iMTAuNSIgZmlsbD0iI0YyNTAyMiIvPjxyZWN0IHg9IjEyLjUiIHk9IjEiIHdpZHRoPSIxMC41IiBoZWlnaHQ9IjEwLjUiIGZpbGw9IiM3RkJBMDAiLz48cmVjdCB4PSIxIiB5PSIxMi41IiB3aWR0aD0iMTAuNSIgaGVpZ2h0PSIxMC41IiBmaWxsPSIjMDBBNEVGIi8+PHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjEwLjUiIGhlaWdodD0iMTAuNSIgZmlsbD0iI0ZGQjkwMCIvPjwvc3ZnPg==" alt="Azure">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="assets/badges/aws-flat.svg" alt="AWS">
+  <img src="assets/badges/azure-flat.svg" alt="Azure">
+  <img src="assets/badges/docker-flat.svg" alt="Docker">
+  <img src="assets/badges/vercel-flat.svg" alt="Vercel">
+  <img src="assets/badges/linux-flat.svg" alt="Linux">
+  <img src="assets/badges/git-flat.svg" alt="Git">
 </p>
 
 **Web & back end**<br>
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+  <img src="assets/badges/typescript-flat.svg" alt="TypeScript">
+  <img src="assets/badges/react-flat.svg" alt="React">
+  <img src="assets/badges/vue-js-flat.svg" alt="Vue.js">
+  <img src="assets/badges/node-js-flat.svg" alt="Node.js">
+  <img src="assets/badges/fastapi-flat.svg" alt="FastAPI">
+  <img src="assets/badges/flask-flat.svg" alt="Flask">
+  <img src="assets/badges/php-flat.svg" alt="PHP">
 </p>
 
 **Data & platforms**<br>
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress">
-  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify">
-  <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo">
+  <img src="assets/badges/postgresql-flat.svg" alt="PostgreSQL">
+  <img src="assets/badges/mysql-flat.svg" alt="MySQL">
+  <img src="assets/badges/mongodb-flat.svg" alt="MongoDB">
+  <img src="assets/badges/wordpress-flat.svg" alt="WordPress">
+  <img src="assets/badges/shopify-flat.svg" alt="Shopify">
+  <img src="assets/badges/odoo-flat.svg" alt="Odoo">
 </p>
 
 Also: RAG and embeddings, tool-using agents, LLM evaluation, Kafka, SSO, GDPR and SOC 2 controls, and authorized bug-bounty testing.
