@@ -54,23 +54,25 @@ Earlier work: Pakistani Sign Language recognition with deep learning and OpenCV,
 
 ## 🤝 Recent open-source contributions
 
-49 merged pull requests in Python and TypeScript open source, from AI and data libraries to automotive diagnostics. Each one fixes a reproduced bug and comes with a regression test.
+Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data libraries to automotive diagnostics and infrastructure automation, most with regression tests.
 
 <table>
   <tr>
-    <td align="center" width="96"><a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/lancedb.png?size=80" width="48" alt="LanceDB"><br><sub><b>LanceDB</b></sub></a><br><sub>✅ 33 merged</sub></td>
-    <td align="center" width="96"><a href="https://github.com/mercedes-benz/odxtools/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/mercedes-benz.png?size=80" width="48" alt="Mercedes-Benz"><br><sub><b>Mercedes-Benz</b></sub></a><br><sub>✅ 14 merged</sub></td>
-    <td align="center" width="96"><a href="https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/qdrant.png?size=80" width="48" alt="Qdrant"><br><sub><b>Qdrant</b></sub></a><br><sub>✅ 1 merged</sub></td>
-    <td align="center" width="96"><a href="https://github.com/pydata/xarray/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/pydata.png?size=80" width="48" alt="xarray"><br><sub><b>xarray</b></sub></a><br><sub>✅ 1 merged</sub></td>
+    <td align="center" width="96"><a href="https://github.com/search?q=org%3Atelekom-mms+is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala&amp;type=pullrequests"><img src="https://github.com/telekom-mms.png?size=80" width="48" alt="Deutsche Telekom MMS"><br><sub><b>Deutsche Telekom MMS</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/lancedb.png?size=80" width="48" alt="LanceDB"><br><sub><b>LanceDB</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/mercedes-benz/odxtools/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/mercedes-benz.png?size=80" width="48" alt="Mercedes-Benz"><br><sub><b>Mercedes-Benz</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/qdrant.png?size=80" width="48" alt="Qdrant"><br><sub><b>Qdrant</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/pydata/xarray/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/pydata.png?size=80" width="48" alt="xarray"><br><sub><b>xarray</b></sub></a></td>
   </tr>
 </table>
 
+- **Deutsche Telekom MMS** · [Align service template options between the Ansible role and module for Icinga Director](https://github.com/telekom-mms/ansible-collection-icinga-director/pull/350)
 - **Mercedes-Benz odxtools** · [Respect open and infinite case limits when en- and decoding multiplexers in automotive diagnostic (ODX) data](https://github.com/mercedes-benz/odxtools/pull/580)
 - **Mercedes-Benz odxtools** · [Keep structure references, visibility, admin data and special data of fields when writing PDX files](https://github.com/mercedes-benz/odxtools/pull/577)
 - **Mercedes-Benz odxtools** · [Reject invalid BCD digits when decoding, instead of returning wrong numbers](https://github.com/mercedes-benz/odxtools/pull/572)
 - **Mercedes-Benz odxtools** · [Fix encoding of messages with several structures that use length or table keys](https://github.com/mercedes-benz/odxtools/pull/548)
 - **LanceDB** · [Honor `batch_size` and `max_concurrency` for Cohere embeddings served from a custom endpoint](https://github.com/lancedb/lancedb/pull/6091)
-- **LanceDB** · [Store dates exactly in every timestamp unit in the Node.js SDK](https://github.com/lancedb/lancedb/pull/5593), one of 18 data-validation fixes there
+- **LanceDB** · [Store dates exactly in every timestamp unit in the Node.js SDK](https://github.com/lancedb/lancedb/pull/5593)
 - **LanceDB** · [Support float16 vector columns with float32 embedding models](https://github.com/lancedb/lancedb/pull/5578)
 - **xarray** · [Treat masked values as missing in in-place operations like `+=`, instead of silently using the data under the mask](https://github.com/pydata/xarray/pull/11955)
 - **Qdrant** · [Use the per-call timeout as the gRPC deadline for collection and index operations](https://github.com/qdrant/qdrant-client/pull/1732)
