@@ -62,6 +62,7 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
     <td align="center" width="96"><a href="https://github.com/search?q=org%3Atelekom-mms+is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala&amp;type=pullrequests"><img src="https://github.com/telekom-mms.png?size=80" width="48" alt="Deutsche Telekom MMS"><br><sub><b>Deutsche Telekom MMS</b></sub></a></td>
     <td align="center" width="96"><a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/lancedb.png?size=80" width="48" alt="LanceDB"><br><sub><b>LanceDB</b></sub></a></td>
     <td align="center" width="96"><a href="https://github.com/mercedes-benz/odxtools/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/mercedes-benz.png?size=80" width="48" alt="Mercedes-Benz"><br><sub><b>Mercedes-Benz</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/NousResearch/hermes-agent/commits?author=AsadullahMaliyawala"><img src="https://github.com/NousResearch.png?size=80" width="48" alt="Nous Research"><br><sub><b>Nous Research</b></sub></a></td>
     <td align="center" width="96"><a href="https://github.com/pyiron/executorlib/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/pyiron.png?size=80" width="48" alt="pyiron"><br><sub><b>pyiron</b></sub></a></td>
     <td align="center" width="96"><a href="https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/qdrant.png?size=80" width="48" alt="Qdrant"><br><sub><b>Qdrant</b></sub></a></td>
     <td align="center" width="96"><a href="https://github.com/pydata/xarray/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/pydata.png?size=80" width="48" alt="xarray"><br><sub><b>xarray</b></sub></a></td>
@@ -77,6 +78,7 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
 - **LanceDB** · [Honor `batch_size` and `max_concurrency` for Cohere embeddings served from a custom endpoint](https://github.com/lancedb/lancedb/pull/6091)
 - **LanceDB** · [Store dates exactly in every timestamp unit in the Node.js SDK](https://github.com/lancedb/lancedb/pull/5593)
 - **LanceDB** · [Support float16 vector columns with float32 embedding models](https://github.com/lancedb/lancedb/pull/5578)
+- **Nous Research Hermes Agent** · [Treat a PortAudio start-up failure as missing local audio in voice mode](https://github.com/NousResearch/hermes-agent/commit/bd60ff2115)
 - **pyiron executorlib** · [Keep the dependency scheduler running when futures are cancelled, instead of hanging every later task](https://github.com/pyiron/executorlib/pull/1140)
 - **xarray** · [Treat masked values as missing in in-place operations like `+=`, instead of silently using the data under the mask](https://github.com/pydata/xarray/pull/11955)
 - **Qdrant** · [Use the per-call timeout as the gRPC deadline for collection and index operations](https://github.com/qdrant/qdrant-client/pull/1732)
