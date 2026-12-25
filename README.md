@@ -60,8 +60,11 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
   <tr>
     <td align="center" width="96"><a href="https://github.com/telekom/scale/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/telekom.png?size=80" width="48" alt="Deutsche Telekom"><br><sub><b>Deutsche Telekom</b></sub></a></td>
     <td align="center" width="96"><a href="https://github.com/search?q=org%3Atelekom-mms+is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala&amp;type=pullrequests"><img src="https://github.com/telekom-mms.png?size=80" width="48" alt="Deutsche Telekom MMS"><br><sub><b>Deutsche Telekom MMS</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/Fraunhofer-AISEC/gallia/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/Fraunhofer-AISEC.png?size=80" width="48" alt="Fraunhofer AISEC"><br><sub><b>Fraunhofer AISEC</b></sub></a></td>
     <td align="center" width="96"><a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/lancedb.png?size=80" width="48" alt="LanceDB"><br><sub><b>LanceDB</b></sub></a></td>
     <td align="center" width="96"><a href="https://github.com/mercedes-benz/odxtools/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/mercedes-benz.png?size=80" width="48" alt="Mercedes-Benz"><br><sub><b>Mercedes-Benz</b></sub></a></td>
+  </tr>
+  <tr>
     <td align="center" width="96"><a href="https://github.com/NousResearch/hermes-agent/commits?author=AsadullahMaliyawala"><img src="https://github.com/NousResearch.png?size=80" width="48" alt="Nous Research"><br><sub><b>Nous Research</b></sub></a></td>
     <td align="center" width="96"><a href="https://github.com/pyiron/executorlib/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/pyiron.png?size=80" width="48" alt="pyiron"><br><sub><b>pyiron</b></sub></a></td>
     <td align="center" width="96"><a href="https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/qdrant.png?size=80" width="48" alt="Qdrant"><br><sub><b>Qdrant</b></sub></a></td>
@@ -71,6 +74,7 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
 
 - **Deutsche Telekom Scale** · [Snap dragged slider values to the step grid and fix a crash with step marks in the Telekom design system](https://github.com/telekom/scale/pull/2575)
 - **Deutsche Telekom MMS** · [Align service template options between the Ansible role and module for Icinga Director](https://github.com/telekom-mms/ansible-collection-icinga-director/pull/350)
+- **Fraunhofer AISEC gallia** · [Fix wrongly encoded vehicle diagnostic (UDS) messages, including one that cleared all identifiers instead of a single one](https://github.com/Fraunhofer-AISEC/gallia/pull/923)
 - **Mercedes-Benz odxtools** · [Respect open and infinite case limits when en- and decoding multiplexers in automotive diagnostic (ODX) data](https://github.com/mercedes-benz/odxtools/pull/580)
 - **Mercedes-Benz odxtools** · [Keep structure references, visibility, admin data and special data of fields when writing PDX files](https://github.com/mercedes-benz/odxtools/pull/577)
 - **Mercedes-Benz odxtools** · [Reject invalid BCD digits when decoding, instead of returning wrong numbers](https://github.com/mercedes-benz/odxtools/pull/572)
