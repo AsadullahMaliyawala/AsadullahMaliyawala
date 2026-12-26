@@ -89,6 +89,9 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
 - **pyiron executorlib** · [Keep the dependency scheduler running when futures are cancelled, instead of hanging every later task](https://github.com/pyiron/executorlib/pull/1140)
 - **xarray** · [Treat masked values as missing in in-place operations like `+=`, instead of silently using the data under the mask](https://github.com/pydata/xarray/pull/11955)
 - **Qdrant** · [Use the per-call timeout as the gRPC deadline for collection and index operations](https://github.com/qdrant/qdrant-client/pull/1732)
+- **FastSurfer** · [Map brain parcellations to the surface even when the segmentation has no insula label, instead of crashing](https://github.com/Deep-MI/FastSurfer/pull/995)
+- **PySCIPOpt** · [Return the correct row sides from `LP.getSides()` for ranges that do not start at row 0, instead of reading uninitialized memory](https://github.com/scipopt/PySCIPOpt/pull/1311)
+- **oemof TESPy** · [Reject characteristic lines and maps with descending data, instead of silently returning wrong values](https://github.com/oemof/tespy/pull/1174)
 
 ## 🧰 Stack
 
