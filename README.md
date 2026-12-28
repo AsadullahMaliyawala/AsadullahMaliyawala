@@ -24,25 +24,6 @@ From 2023 to 2026 I worked at The MediaGale, most recently as a Data Scientist. 
   </tr>
 </table>
 
-## 🛠️ Products I build
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/logos/clausign.png" width="20" height="20" align="top" alt="Clausign logo">&nbsp;<b><a href="https://www.clausign.com">Clausign</a></b><br>
-      <sub>Secure e-signature &amp; contract platform</sub><br><br>
-      Sequential signing, identity-checked links, NDA-gated data rooms and contract tracking. AES-256 at rest, a SHA-256 tamper-evident audit trail, SSO and GDPR. Ships as web, iOS and Android apps, with a public REST API and webhooks.
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/logos/fregio.png" width="20" height="20" align="top" alt="Fregio logo">&nbsp;<b><a href="https://www.fregio.ai">Fregio</a></b><br>
-      <sub>AI agent that builds and runs websites</sub><br><br>
-      Fregio's agent provisions, builds and edits WordPress sites end to end, generating PHP and theme code. Python orchestration with preflight checks, concurrency, backoff and webhook callbacks.
-    </td>
-  </tr>
-</table>
-
-**Now building: Canopy**, an AI operating system. A Secretary agent takes requests in plain language, plans the work and spawns specialist agents. Each agent has its own identity, tasks, isolated computer, tools, permissions, memory and audit trail. Security is enforced outside the model: sensitive tool calls go through a permission engine and a token-bound approval center, credentials are stored only as references, and workspaces never share data. Phase 1 (control plane and live command center) is built with FastAPI, Next.js, PostgreSQL, Redis and server-sent events; Docker sandboxes and Playwright browsers come next.
-
 ## 📄 Research
 
 <a href="https://arxiv.org/abs/2611.31790"><img src="assets/badges/arxiv-flat.svg" alt="arXiv"></a>
