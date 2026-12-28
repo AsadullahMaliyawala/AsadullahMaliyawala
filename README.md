@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v6.svg">
-  <img alt="Asadullah Maliyawala, Data & AI Engineer and language-model researcher" src="assets/banner-light-v6.svg" width="100%">
-</picture>
+<img alt="Asadullah Salim, Data and AI Engineer and open source contributor. I connect your systems, automate the busywork and build AI agents." src="assets/banner-v7.webp" width="100%">
 
 <p align="center">
   <a href="https://arxiv.org/abs/2611.31790"><img src="assets/badges/arxiv-paper-hero.svg" alt="arXiv paper"></a>&nbsp;
@@ -11,9 +8,21 @@
 
 <br>
 
-I build AI systems that run in production, and I study how language models work underneath.
+Most companies already have the data they need. It's just stuck in different systems, old spreadsheets and reports someone rebuilds by hand every week. **I fix that.**
 
-I work as a **Data & AI Engineer** at The Media Gale, shipping LLM pipelines, agentic automation and ML models. Since 2023 I've also been an independent software engineer for clients in the US, UK, Canada and Australia. Based in Karachi, Pakistan.
+I'm Asadullah Salim (I publish as Asadullah Maliyawala), a **Data & AI Engineer** with six years of experience across software development, ERP, e-commerce operations and data. I connect fragmented data, automate repetitive processes and build AI tools. I also study how language models work underneath.
+
+From 2023 to 2026 I worked at The MediaGale, most recently as a Data Scientist. Since 2023 I've also been an independent software engineer for clients in the US, UK, Canada and Australia. I'm based in Karachi, Pakistan, and moving to Germany in March 2027 for my M.Sc. in Web and Data Science at Universität Koblenz.
+
+## 💼 What I do
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>AI agents &amp; automation</b><br><br>Custom assistants in Copilot Studio, RAG that answers from your own documents, and manual steps replaced with Power Automate and n8n.</td>
+    <td width="33%" valign="top"><b>Business apps &amp; ERP</b><br><br>Hands-on ERP work in Odoo and Microsoft Dynamics for products, stock and orders, plus business apps built around how teams really work.</td>
+    <td width="33%" valign="top"><b>Data engineering &amp; BI</b><br><br>ETL pipelines in Python and SQL, scattered sources brought together in Azure, Fabric and Databricks, and dashboards in Power BI.</td>
+  </tr>
+</table>
 
 ## 🛠️ Products I build
 
@@ -115,6 +124,17 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
   <img src="assets/badges/numpy-flat.svg" alt="NumPy">
 </p>
 
+**Automation, data & ERP**<br>
+<p>
+  <img src="assets/badges/copilot-studio-flat.svg" alt="Copilot Studio">
+  <img src="assets/badges/power-automate-flat.svg" alt="Power Automate">
+  <img src="assets/badges/power-apps-flat.svg" alt="Power Apps">
+  <img src="assets/badges/microsoft-fabric-flat.svg" alt="Microsoft Fabric">
+  <img src="assets/badges/databricks-flat.svg" alt="Databricks">
+  <img src="assets/badges/power-bi-flat.svg" alt="Power BI">
+  <img src="assets/badges/dynamics-365-flat.svg" alt="Dynamics 365">
+</p>
+
 **AI tools & agents**<br>
 <p>
   <img src="assets/badges/microsoft-copilot-flat.svg" alt="Microsoft Copilot">
@@ -160,10 +180,11 @@ Also: RAG and embeddings, tool-using agents, LLM evaluation, Kafka, SSO, GDPR an
 
 ## 🎓 Education
 
+- **M.Sc. Web and Data Science**, Universität Koblenz, Germany · from 2027
 - **B.Sc. (Hons) Data Science**, Ziauddin University, Karachi · 2021 – 2025
 - Diploma in Software Development, Aptech · 2023
 
 ---
 
-<p align="center">Open to <b>ML / AI engineering roles</b> (remote or in Pakistan) and to research collaborations on language models.<br>
+<p align="center">Open to <b>Data Engineering, BI and AI roles</b> (remote, in Pakistan, or Werkstudent positions in Germany) and to research collaborations on language models.<br>
 The best way to reach me is <a href="https://www.linkedin.com/in/asadullah-maliyawala/">LinkedIn</a>.</p>
