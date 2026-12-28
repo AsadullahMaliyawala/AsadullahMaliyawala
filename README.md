@@ -1,4 +1,4 @@
-<img alt="Asadullah Salim, Data and AI Engineer and open source contributor. I connect your systems, automate the busywork and build AI agents." src="assets/banner-v7.webp" width="100%">
+<img alt="Asadullah Salim, Data and AI Engineer and open source contributor. I connect your systems, automate the busywork and build AI agents." src="assets/banner-v8.webp" width="100%">
 
 <p align="center">
   <a href="https://arxiv.org/abs/2611.31790"><img src="assets/badges/arxiv-paper-hero.svg" alt="arXiv paper"></a>&nbsp;
