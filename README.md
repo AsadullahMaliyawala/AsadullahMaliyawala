@@ -44,29 +44,31 @@ Earlier work: Pakistani Sign Language recognition with deep learning and OpenCV,
 
 ## 🤝 Recent open-source contributions
 
-Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data libraries to automotive diagnostics, robotics, weather data, vulnerability management and infrastructure automation, most with regression tests.
+Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data libraries to automotive diagnostics, robotics, weather data, microscopy, smart heating, vulnerability management and infrastructure automation, most with regression tests.
 
 <table>
   <tr>
-    <td align="center" width="169"><a href="https://github.com/telekom/scale/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/telekom.png?size=80" width="48" alt="Deutsche Telekom"><br><sub><b>Deutsche Telekom</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/search?q=org%3Atelekom-mms+is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala&amp;type=pullrequests"><img src="https://github.com/telekom-mms.png?size=80" width="48" alt="Deutsche Telekom MMS"><br><sub><b>Telekom MMS</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/Fraunhofer-AISEC/gallia/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/Fraunhofer-AISEC.png?size=80" width="48" alt="Fraunhofer AISEC"><br><sub><b>Fraunhofer AISEC</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/lancedb.png?size=80" width="48" alt="LanceDB"><br><sub><b>LanceDB</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/mercedes-benz/odxtools/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/mercedes-benz.png?size=80" width="48" alt="Mercedes-Benz"><br><sub><b>Mercedes-Benz</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/telekom/scale/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/telekom.png?size=80" width="48" alt="Deutsche Telekom"><br><sub><b>Deutsche Telekom</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/search?q=org%3Atelekom-mms+is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala&amp;type=pullrequests"><img src="https://github.com/telekom-mms.png?size=80" width="48" alt="Deutsche Telekom MMS"><br><sub><b>Telekom MMS</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/Fraunhofer-AISEC/gallia/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/Fraunhofer-AISEC.png?size=80" width="48" alt="Fraunhofer AISEC"><br><sub><b>Fraunhofer AISEC</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/lancedb/lancedb/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/lancedb.png?size=80" width="48" alt="LanceDB"><br><sub><b>LanceDB</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/mercedes-benz/odxtools/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/mercedes-benz.png?size=80" width="48" alt="Mercedes-Benz"><br><sub><b>Mercedes-Benz</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/NousResearch/hermes-agent/commits?author=AsadullahMaliyawala"><img src="https://github.com/NousResearch.png?size=80" width="48" alt="Nous Research"><br><sub><b>Nous Research</b></sub></a></td>
   </tr>
   <tr>
-    <td align="center" width="169"><a href="https://github.com/NousResearch/hermes-agent/commits?author=AsadullahMaliyawala"><img src="https://github.com/NousResearch.png?size=80" width="48" alt="Nous Research"><br><sub><b>Nous Research</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/pyiron/executorlib/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/pyiron.png?size=80" width="48" alt="pyiron"><br><sub><b>pyiron</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/qdrant.png?size=80" width="48" alt="Qdrant"><br><sub><b>Qdrant</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/pydata/xarray/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/pydata.png?size=80" width="48" alt="xarray"><br><sub><b>xarray</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/Deep-MI/FastSurfer/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/Deep-MI.png?size=80" width="48" alt="FastSurfer"><br><sub><b>FastSurfer</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/pyiron/executorlib/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/pyiron.png?size=80" width="48" alt="pyiron"><br><sub><b>pyiron</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/qdrant/qdrant-client/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/qdrant.png?size=80" width="48" alt="Qdrant"><br><sub><b>Qdrant</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/pydata/xarray/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/pydata.png?size=80" width="48" alt="xarray"><br><sub><b>xarray</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/Deep-MI/FastSurfer/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/Deep-MI.png?size=80" width="48" alt="FastSurfer"><br><sub><b>FastSurfer</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/scipopt/PySCIPOpt/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/scipopt.png?size=80" width="48" alt="PySCIPOpt"><br><sub><b>PySCIPOpt</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/oemof/tespy/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/oemof.png?size=80" width="48" alt="TESPy"><br><sub><b>TESPy</b></sub></a></td>
   </tr>
   <tr>
-    <td align="center" width="169"><a href="https://github.com/scipopt/PySCIPOpt/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/scipopt.png?size=80" width="48" alt="PySCIPOpt"><br><sub><b>PySCIPOpt</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/oemof/tespy/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/oemof.png?size=80" width="48" alt="TESPy"><br><sub><b>TESPy</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/meteostat/meteostat/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/meteostat.png?size=80" width="48" alt="Meteostat"><br><sub><b>Meteostat</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/zauberzeug/rosys/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/zauberzeug.png?size=80" width="48" alt="Zauberzeug"><br><sub><b>Zauberzeug</b></sub></a></td>
-    <td align="center" width="169"><a href="https://github.com/greenbone/python-gvm/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/greenbone.png?size=80" width="48" alt="Greenbone"><br><sub><b>Greenbone</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/meteostat/meteostat/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/meteostat.png?size=80" width="48" alt="Meteostat"><br><sub><b>Meteostat</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/zauberzeug/rosys/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/zauberzeug.png?size=80" width="48" alt="Zauberzeug"><br><sub><b>Zauberzeug</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/greenbone/python-gvm/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/greenbone.png?size=80" width="48" alt="Greenbone"><br><sub><b>Greenbone</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/openviess/PyViCare/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/openviess.png?size=80" width="48" alt="PyViCare"><br><sub><b>PyViCare</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/computational-cell-analytics/micro-sam/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/computational-cell-analytics.png?size=80" width="48" alt="micro-sam"><br><sub><b>micro-sam</b></sub></a></td>
   </tr>
 </table>
 
@@ -90,6 +92,8 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
 - **Zauberzeug RoSys** · [Update sunrise and sunset of a running robot schedule every day, instead of keeping the times of the start day](https://github.com/zauberzeug/rosys/pull/524)
 - **Meteostat** · [Stop returning the hourly weather data of a different station whose file name happens to contain the station ID](https://github.com/meteostat/meteostat/pull/410)
 - **Greenbone python-gvm** · [Send the OIDC provider URL in the element the vulnerability manager reads, so integration configs can be set up](https://github.com/greenbone/python-gvm/pull/1423)
+- **PyViCare (Viessmann heating API)** · [Give each device behind a gateway only its own features, instead of mixing up a boiler and a heat pump](https://github.com/openviess/PyViCare/pull/940)
+- **micro-sam, University of Göttingen** · [Keep crescent-shaped and other concave cells when tracking them in microscopy videos, instead of losing them](https://github.com/computational-cell-analytics/micro-sam/pull/1537)
 
 ## 🧰 Stack
 
