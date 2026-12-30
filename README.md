@@ -73,6 +73,7 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
   </tr>
   <tr>
     <td align="center" width="141"><a href="https://github.com/Open-MSS/MSS/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/Open-MSS.png?size=80" width="48" alt="Open-MSS"><br><sub><b>Open-MSS</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/shopware/frontends/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/shopware.png?size=80" width="48" alt="Shopware"><br><sub><b>Shopware</b></sub></a></td>
   </tr>
 </table>
 
@@ -100,6 +101,7 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
 - **micro-sam, University of Göttingen** · [Keep crescent-shaped and other concave cells when tracking them in microscopy videos, instead of losing them](https://github.com/computational-cell-analytics/micro-sam/pull/1537)
 - **DB Systel (Deutsche Bahn) Trivy Vulnerability Explorer** · [Keep selected vulnerabilities and filters when switching between steps, instead of losing the triage work](https://github.com/dbsystel/trivy-vulnerability-explorer/pull/1248)
 - **Mission Support System (Open-MSS)** · [Read the settings file as UTF-8, so names with umlauts and accents stay correct on Windows](https://github.com/Open-MSS/MSS/pull/3447)
+- **Shopware Frontends** · [Load background images at the right size when their URL has a query or their file name has parentheses](https://github.com/shopware/frontends/pull/2976)
 
 ## 🧰 Stack
 
