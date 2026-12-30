@@ -71,6 +71,9 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
     <td align="center" width="141"><a href="https://github.com/computational-cell-analytics/micro-sam/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/computational-cell-analytics.png?size=80" width="48" alt="micro-sam"><br><sub><b>micro-sam</b></sub></a></td>
     <td align="center" width="141"><a href="https://github.com/dbsystel/trivy-vulnerability-explorer/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/dbsystel.png?size=80" width="48" alt="DB Systel"><br><sub><b>DB Systel</b></sub></a></td>
   </tr>
+  <tr>
+    <td align="center" width="141"><a href="https://github.com/Open-MSS/MSS/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/Open-MSS.png?size=80" width="48" alt="Open-MSS"><br><sub><b>Open-MSS</b></sub></a></td>
+  </tr>
 </table>
 
 - **Deutsche Telekom Scale** · [Snap dragged slider values to the step grid and fix a crash with step marks in the Telekom design system](https://github.com/telekom/scale/pull/2575)
@@ -96,6 +99,7 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
 - **PyViCare (Viessmann heating API)** · [Give each device behind a gateway only its own features, instead of mixing up a boiler and a heat pump](https://github.com/openviess/PyViCare/pull/940)
 - **micro-sam, University of Göttingen** · [Keep crescent-shaped and other concave cells when tracking them in microscopy videos, instead of losing them](https://github.com/computational-cell-analytics/micro-sam/pull/1537)
 - **DB Systel (Deutsche Bahn) Trivy Vulnerability Explorer** · [Keep selected vulnerabilities and filters when switching between steps, instead of losing the triage work](https://github.com/dbsystel/trivy-vulnerability-explorer/pull/1248)
+- **Mission Support System (Open-MSS)** · [Read the settings file as UTF-8, so names with umlauts and accents stay correct on Windows](https://github.com/Open-MSS/MSS/pull/3447)
 
 ## 🧰 Stack
 
