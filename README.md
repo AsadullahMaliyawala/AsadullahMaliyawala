@@ -75,6 +75,7 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
     <td align="center" width="141"><a href="https://github.com/Open-MSS/MSS/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/Open-MSS.png?size=80" width="48" alt="Open-MSS"><br><sub><b>Open-MSS</b></sub></a></td>
     <td align="center" width="141"><a href="https://github.com/shopware/frontends/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/shopware.png?size=80" width="48" alt="Shopware"><br><sub><b>Shopware</b></sub></a></td>
     <td align="center" width="141"><a href="https://github.com/bioimage-io/core-bioimage-io-python/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/bioimage-io.png?size=80" width="48" alt="BioImage.IO"><br><sub><b>BioImage.IO</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/contentful/contentful-import/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/contentful.png?size=80" width="48" alt="Contentful"><br><sub><b>Contentful</b></sub></a></td>
   </tr>
 </table>
 
@@ -104,6 +105,7 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
 - **Mission Support System (Open-MSS)** · [Read the settings file as UTF-8, so names with umlauts and accents stay correct on Windows](https://github.com/Open-MSS/MSS/pull/3447)
 - **Shopware Frontends** · [Load background images at the right size when their URL has a query or their file name has parentheses](https://github.com/shopware/frontends/pull/2976)
 - **BioImage.IO** · [Load and save image tensors on Windows again, instead of failing for every local file](https://github.com/bioimage-io/core-bioimage-io-python/pull/521)
+- **Contentful** · [Imports without releases finish cleanly in organizations that do not have Timeline](https://github.com/contentful/contentful-import/pull/1735)
 
 ## 🧰 Stack
 
