@@ -77,6 +77,7 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
     <td align="center" width="141"><a href="https://github.com/bioimage-io/core-bioimage-io-python/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/bioimage-io.png?size=80" width="48" alt="BioImage.IO"><br><sub><b>BioImage.IO</b></sub></a></td>
     <td align="center" width="141"><a href="https://github.com/contentful/contentful-import/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/contentful.png?size=80" width="48" alt="Contentful"><br><sub><b>Contentful</b></sub></a></td>
     <td align="center" width="141"><a href="https://github.com/wradlib/wradlib/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/wradlib.png?size=80" width="48" alt="wradlib"><br><sub><b>wradlib</b></sub></a></td>
+    <td align="center" width="141"><a href="https://github.com/patroni/patroni/pulls?q=is%3Apr+is%3Amerged+author%3AAsadullahMaliyawala"><img src="https://github.com/patroni.png?size=80" width="48" alt="Patroni"><br><sub><b>Patroni</b></sub></a></td>
   </tr>
 </table>
 
@@ -108,6 +109,7 @@ Merged bug fixes in Python, TypeScript and Ansible open source, from AI and data
 - **BioImage.IO** · [Load and save image tensors on Windows again, instead of failing for every local file](https://github.com/bioimage-io/core-bioimage-io-python/pull/521)
 - **Contentful** · [Imports without releases finish cleanly in organizations that do not have Timeline](https://github.com/contentful/contentful-import/pull/1735)
 - **wradlib** · [Mark the missing cells of RADOLAN weather radar files in ASCII format correctly, instead of overwriting valid cells in the first row](https://github.com/wradlib/wradlib/pull/826)
+- **Patroni** · [Logical replication slots no longer retry in a busy loop when advancing fails](https://github.com/patroni/patroni/pull/3898)
 
 ## 🧰 Stack
 
